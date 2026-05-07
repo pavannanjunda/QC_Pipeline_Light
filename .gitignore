@@ -17,3 +17,4 @@ test_sync.py
 sync_to_db.py
 *.zip
 *.log
+venv/
